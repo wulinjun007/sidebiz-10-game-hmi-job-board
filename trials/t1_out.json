@@ -1,0 +1,51 @@
+{
+ "datasette": "datasette, version 0.65.7",
+ "facet_ms": 44,
+ "real_rows": 38,
+ "facets": {
+  "category": {
+   "3D/技术美术": 15,
+   "游戏交互/UI": 13,
+   "动效": 6,
+   "产品/体验设计": 3,
+   "HMI/座舱 UX": 1
+  },
+  "seniority": {
+   "中级": 13,
+   "专家/主管": 12,
+   "资深": 12,
+   "实习": 1
+  }
+ },
+ "ui_rows": 13,
+ "status_facet": {
+  "有效": 24,
+  "新": 18,
+  "待复核": 4
+ },
+ "tables": [
+  "jobs"
+ ],
+ "columns": [
+  "id",
+  "company",
+  "industry",
+  "title",
+  "category",
+  "seniority",
+  "location",
+  "first_published",
+  "updated",
+  "url",
+  "source",
+  "source_api",
+  "credibility",
+  "fetched_at",
+  "last_verified",
+  "sample",
+  "dedup_key",
+  "referral"
+ ],
+ "pii_hits": 0,
+ "total_s": 0.54
+}

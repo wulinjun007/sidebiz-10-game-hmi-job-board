@@ -1,0 +1,62 @@
+{
+ "protego": "0.7.0",
+ "checks": [
+  {
+   "url": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs",
+   "robots_type": "text/plain",
+   "robots_is_html": false,
+   "can_fetch": true,
+   "crawl_delay": null,
+   "decision": "允许"
+  },
+  {
+   "url": "https://boards-api.greenhouse.io/embed/job_board?for=riotgames",
+   "robots_type": "text/plain",
+   "robots_is_html": false,
+   "can_fetch": false,
+   "crawl_delay": null,
+   "decision": "禁止"
+  },
+  {
+   "url": "https://api.lever.co/v0/postings/spotify?mode=json",
+   "robots_type": "text/plain",
+   "robots_is_html": false,
+   "can_fetch": true,
+   "crawl_delay": 1.0,
+   "decision": "允许"
+  },
+  {
+   "url": "https://app.mokahr.com/social-recruitment/shopee/74378",
+   "robots_type": "text/plain",
+   "robots_is_html": false,
+   "can_fetch": false,
+   "crawl_delay": null,
+   "decision": "禁止"
+  },
+  {
+   "url": "https://app.mokahr.com/social-recruitment/example/1",
+   "robots_type": "text/plain",
+   "robots_is_html": false,
+   "can_fetch": true,
+   "crawl_delay": null,
+   "decision": "允许"
+  },
+  {
+   "url": "https://careers.tencent.com/tencentcareer/api/post/Query",
+   "robots_type": "text/html",
+   "robots_is_html": true,
+   "can_fetch": true,
+   "crawl_delay": null,
+   "decision": "robots.txt 返回网页而不是规则：不视为许可，按站点条款人工确认"
+  },
+  {
+   "url": "https://hr.163.com/job-list.html",
+   "robots_type": "text/html",
+   "robots_is_html": true,
+   "can_fetch": true,
+   "crawl_delay": null,
+   "decision": "robots.txt 返回网页而不是规则：不视为许可，按站点条款人工确认"
+  }
+ ],
+ "seconds": 14.02
+}

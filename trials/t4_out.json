@@ -1,0 +1,37 @@
+{
+ "rapidfuzz": "3.14.7",
+ "rows": 38,
+ "exact_title_unique": 35,
+ "naive_groups_without_type": 31,
+ "fuzzy_groups": 32,
+ "merged_examples": [
+  {
+   "company": "Epic Games",
+   "core": "principal animator",
+   "n": 2,
+   "titles": [
+    "Principal Animator"
+   ]
+  },
+  {
+   "company": "Scopely",
+   "core": "lead ui designer",
+   "n": 2,
+   "titles": [
+    "Lead UI Designer"
+   ]
+  },
+  {
+   "company": "Scopely",
+   "core": "principal ux designer",
+   "n": 5,
+   "titles": [
+    "Principal UX Designer",
+    "Principal UX Designer - MONOPOLY GO!",
+    "Principal UX Designer_MONOPOLY GO!"
+   ]
+  }
+ ],
+ "threshold": 90,
+ "ms": 1.1
+}

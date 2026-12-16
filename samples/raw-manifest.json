@@ -1,0 +1,86 @@
+{
+ "note": "原始快照只保存在本机，不上传仓库；此处只列来源、抓取时间（UTC）、岗位数与校验值。",
+ "user_agent": "sidebiz-10-research (manual, low-frequency)",
+ "files": [
+  {
+   "file": "greenhouse-bungie.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/bungie/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:23.730Z",
+   "jobs": 2,
+   "bytes": 3349,
+   "sha256": "29d0455edb30b0b7cb540525da6bfef93633810e9de09746ca49a759a54816eb"
+  },
+  {
+   "file": "greenhouse-epicgames.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/epicgames/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:23.730Z",
+   "jobs": 103,
+   "bytes": 136513,
+   "sha256": "9c2a24bf31b5a64948fa95644eb8897e22bea5a8fc4558709bbed37a44614f19"
+  },
+  {
+   "file": "greenhouse-faradayfuture.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/faradayfuture/jobs",
+   "fetched_at_utc": "2026-12-16T20:53:09.084640+00:00",
+   "jobs": 68,
+   "bytes": 48051,
+   "sha256": "78d288806cbd771753cb2fa46acea9d4b4f15405cc1a06f70c0cb3e8ec254a3d"
+  },
+  {
+   "file": "greenhouse-motional.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/motional/jobs",
+   "fetched_at_utc": "2026-12-16T20:53:09.084640+00:00",
+   "jobs": 64,
+   "bytes": 59974,
+   "sha256": "5c5f72f145e4805ad89ca8f6bb354cd7ce1ee94e592bd736f44676f3f4215b90"
+  },
+  {
+   "file": "greenhouse-nuro.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/nuro/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:23.730Z",
+   "jobs": 91,
+   "bytes": 111896,
+   "sha256": "600cdda6857ef95a4a772cb913040c2c83518fed961183041c16341d3ff95b57"
+  },
+  {
+   "file": "greenhouse-riotgames.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/riotgames/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:54.666134+00:00",
+   "jobs": 188,
+   "bytes": 377790,
+   "sha256": "019be38be384a1e39dc123ca86dd2ca75f38b7a9e2bd5fb4fb8569e3de0a6c35"
+  },
+  {
+   "file": "greenhouse-roblox.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/roblox/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:54.666134+00:00",
+   "jobs": 255,
+   "bytes": 339729,
+   "sha256": "c78df444c2e998b34f3e276cbda76b41ff5f691e093f5adaa192d61128b08c28"
+  },
+  {
+   "file": "greenhouse-scopely.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/scopely/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:23.730Z",
+   "jobs": 151,
+   "bytes": 177167,
+   "sha256": "b94647471e750da6b315f3a3075cf487923a8b4bfc1559578b6ba4d42d9c90ff"
+  },
+  {
+   "file": "greenhouse-sonyinteractiveentertainmentglobal.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/sonyinteractiveentertainmentglobal/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:54.666134+00:00",
+   "jobs": 180,
+   "bytes": 317377,
+   "sha256": "5a03a40b80b9c92bf36a52099b3cf0866f481cb5e5453ebca34a7f5dbca40d47"
+  },
+  {
+   "file": "greenhouse-waymo.json",
+   "source": "https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
+   "fetched_at_utc": "2026-12-16T20:51:54.666134+00:00",
+   "jobs": 321,
+   "bytes": 333075,
+   "sha256": "5ef8c27425052d96c658de6e268558cb8ea7778d01934143385920b0b32bdc28"
+  }
+ ]
+}

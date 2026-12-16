@@ -1,0 +1,146 @@
+{
+ "retrieved_shanghai": "2026-12-17 04:53–04:57",
+ "method": "searchRepositories repo: + listCommits",
+ "repos": [
+  {
+   "name": "simonw/datasette",
+   "sha7": "1b5acfa",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 11820,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "scrapy/scrapy",
+   "sha7": "585bfec",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 65910,
+   "license": "BSD-3-Clause"
+  },
+  {
+   "name": "scrapy/protego",
+   "sha7": "6379061",
+   "commit_date_shanghai": "2026-12-02",
+   "stars": 101,
+   "license": "BSD-3-Clause"
+  },
+  {
+   "name": "rapidfuzz/RapidFuzz",
+   "sha7": "deac251",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 4247,
+   "license": "MIT"
+  },
+  {
+   "name": "dgtlmoon/changedetection.io",
+   "sha7": "6d7089f",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 36470,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "simonw/git-history",
+   "sha7": "f6bf5e2",
+   "commit_date_shanghai": "2025-12-22",
+   "stars": 228,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "apify/crawlee",
+   "sha7": "0fc9ed9",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 26768,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "unclecode/crawl4ai",
+   "sha7": "67b33bd",
+   "commit_date_shanghai": "2026-12-14",
+   "stars": 89079,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "data-privacy-stack/presidio",
+   "sha7": "49e7011",
+   "commit_date_shanghai": "2026-12-13",
+   "stars": 12355,
+   "license": "MIT"
+  },
+  {
+   "name": "SimplifyJobs/New-Grad-Positions",
+   "sha7": "b1248a6",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 18452,
+   "license": "无 LICENSE 文件"
+  },
+  {
+   "name": "simonw/sqlite-utils",
+   "sha7": "ede1f8f",
+   "commit_date_shanghai": "2026-12-15",
+   "stars": 2292,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "frictionlessdata/frictionless-py",
+   "sha7": "a89290d",
+   "commit_date_shanghai": "2026-11-24",
+   "stars": 864,
+   "license": "MIT"
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "sha7": "4bb573b",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 221069,
+   "license": "AGPL-3.0"
+  },
+  {
+   "name": "huginn/huginn",
+   "sha7": "28536de",
+   "commit_date_shanghai": "2026-12-14",
+   "stars": 50785,
+   "license": "MIT"
+  },
+  {
+   "name": "speedyapply/JobSpy",
+   "sha7": "c1be997",
+   "commit_date_shanghai": "2026-11-21",
+   "stars": 5077,
+   "license": "MIT"
+  },
+  {
+   "name": "simonw/shot-scraper",
+   "sha7": "f14311d",
+   "commit_date_shanghai": "2026-12-08",
+   "stars": 2640,
+   "license": "Apache-2.0"
+  },
+  {
+   "name": "dedupeio/dedupe",
+   "sha7": "3f61e79",
+   "commit_date_shanghai": "2025-07-29",
+   "stars": 4535,
+   "license": "MIT"
+  },
+  {
+   "name": "remoteintech/remote-jobs",
+   "sha7": "bb6c0ee",
+   "commit_date_shanghai": "2026-12-17",
+   "stars": 41410,
+   "license": "ISC（含 MIT、SIL 组件）"
+  },
+  {
+   "name": "poteto/hiring-without-whiteboards",
+   "sha7": "f557f8d",
+   "commit_date_shanghai": "2026-11-30",
+   "stars": 54307,
+   "license": "MIT"
+  },
+  {
+   "name": "formulahendry/955.WLB",
+   "sha7": "eff96b0",
+   "commit_date_shanghai": "2025-02-03",
+   "stars": 36460,
+   "license": "无 LICENSE 文件"
+  }
+ ]
+}

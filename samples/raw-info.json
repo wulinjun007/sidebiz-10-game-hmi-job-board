@@ -1,0 +1,221 @@
+{
+ "retrieved": "2026-12-16T20:53:53.263Z",
+ "out": [
+  {
+   "repo": "scrapy/scrapy",
+   "sha": "585bfeca02fe6a089d431439958ff8b7c7ac610c",
+   "date": "2026-12-16T19:36:07Z",
+   "name": "scrapy/scrapy",
+   "stars": 65910,
+   "lic": "BSD-3-Clause",
+   "archived": "false",
+   "desc": "Scrapy, a fast high-level web crawling \\u0026 scraping framework for Python."
+  },
+  {
+   "repo": "scrapy/protego",
+   "sha": "637906185b2a54bb5cb2695d1cabf5188d83461e",
+   "date": "2026-12-01T19:00:07Z",
+   "missing": true
+  },
+  {
+   "repo": "apify/crawlee",
+   "sha": "0fc9ed90fd4d1c0cbd0d3b07dff8ab4d1802fe8d",
+   "date": "2026-12-16T16:52:08Z",
+   "name": "apify/crawlee",
+   "stars": 26768,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In Jav"
+  },
+  {
+   "repo": "unclecode/crawl4ai",
+   "sha": "67b33bd827ca110c171d1e28100c26c03de0946f",
+   "date": "2026-12-14T10:19:53Z",
+   "name": "unclecode/crawl4ai",
+   "stars": 89079,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API k"
+  },
+  {
+   "repo": "dgtlmoon/changedetection.io",
+   "sha": "6d7089fb6863820c010e8dda19864ab4e5086e80",
+   "date": "2026-12-16T18:09:14Z",
+   "name": "dgtlmoon/changedetection.io",
+   "stars": 36470,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Best and simplest tool for website change detection, web page monitoring, and website change alerts."
+  },
+  {
+   "repo": "simonw/datasette",
+   "sha": "1b5acfa5a98d67649432aedd8207d874181484af",
+   "date": "2026-12-16T16:07:12Z",
+   "name": "simonw/datasette",
+   "stars": 11820,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "An open source multi-tool for exploring and publishing data"
+  },
+  {
+   "repo": "simonw/git-history",
+   "sha": "f6bf5e248c5fd56e37a0ab9c76bc8ce29a91e881",
+   "date": "2025-12-21T20:15:26Z",
+   "missing": true
+  },
+  {
+   "repo": "simonw/sqlite-utils",
+   "sha": "ede1f8ff4d8b0c3de3559bebe92ee57c2d2bc564",
+   "date": "2026-12-14T22:40:51Z",
+   "name": "simonw/sqlite-utils",
+   "stars": 2292,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "Python CLI utility and library for manipulating SQLite databases"
+  },
+  {
+   "repo": "rapidfuzz/RapidFuzz",
+   "sha": "deac2513be77503d2af258c663986559d3d18675",
+   "date": "2026-12-16T17:52:24Z",
+   "name": "rapidfuzz/RapidFuzz",
+   "stars": 4247,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Rapid fuzzy string matching in Python using various string metrics"
+  },
+  {
+   "repo": "dedupeio/dedupe",
+   "sha": "3f61e79102910bd355e920a2df7e44c14c9cb247",
+   "date": "2025-07-29T00:18:20Z",
+   "name": "dedupeio/dedupe",
+   "stars": 4535,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": ":id: A python library for accurate and scalable fuzzy matching, record deduplication and entity-reso"
+  },
+  {
+   "repo": "microsoft/presidio",
+   "sha": "49e7011093502c7143942f73d26763386b90dbd3",
+   "date": "2026-12-13T05:32:36Z",
+   "missing": true
+  },
+  {
+   "repo": "speedyapply/JobSpy",
+   "sha": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+   "date": "2026-11-20T18:29:44Z",
+   "name": "speedyapply/JobSpy",
+   "stars": 5077,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Jobs scraper library for LinkedIn, Indeed, ZipRecruiter, Glassdoor, SEEK, Naukri, HelloWork, Bayt & "
+  },
+  {
+   "repo": "SimplifyJobs/New-Grad-Positions",
+   "sha": "b1248a6512c85012be684c2d610d0a10d82c8c7e",
+   "date": "2026-12-16T20:32:01Z",
+   "name": "SimplifyJobs/New-Grad-Positions",
+   "stars": 18452,
+   "lic": null,
+   "archived": "false",
+   "desc": "A collection of full time roles in SWE, Quant, and PM for new grads."
+  },
+  {
+   "repo": "SimplifyJobs/Summer2026-Internships",
+   "sha": "f02b31050d6c54ce43f4bd3488cd8fca557b918a",
+   "date": "2026-12-16T20:32:18Z",
+   "missing": true
+  },
+  {
+   "repo": "frictionlessdata/frictionless-py",
+   "sha": "a89290dd78145a6b30c41da03994c8d4a00d1370",
+   "date": "2026-11-24T11:54:14Z",
+   "name": "frictionlessdata/frictionless-py",
+   "stars": 864,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Data management framework for Python that provides functionality to describe, extract, validate, and"
+  },
+  {
+   "repo": "formulahendry/955.WLB",
+   "sha": "eff96b0b20a5fc71d1d51cd9ff0c225eb5da140e",
+   "date": "2025-02-03T05:14:25Z",
+   "missing": true
+  },
+  {
+   "repo": "huginn/huginn",
+   "sha": "28536debb2bb93d62fadce667b6fa5c4000a47c0",
+   "date": "2026-12-13T18:15:34Z",
+   "name": "huginn/huginn",
+   "stars": 50785,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Create agents that monitor and act on your behalf.  Your agents are standing by!"
+  },
+  {
+   "repo": "poteto/hiring-without-whiteboards",
+   "sha": "f557f8d0481d18022a0451c4568c08a927268a1d",
+   "date": "2026-11-30T15:57:11Z",
+   "name": "poteto/hiring-without-whiteboards",
+   "stars": 54307,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "⭐️  Companies that don't have a broken hiring process"
+  },
+  {
+   "repo": "remoteintech/remote-jobs",
+   "sha": "bb6c0eef4b0126e65e793f8a3049e76637ca72b2",
+   "date": "2026-12-16T19:00:49Z",
+   "name": "remoteintech/remote-jobs",
+   "stars": 41410,
+   "lic": "NOASSERTION",
+   "archived": "false",
+   "desc": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "sha": "4bb573b81221403d6410f5d4b3c599dbaaf8d91a",
+   "date": "2026-12-16T20:39:30Z",
+   "name": "firecrawl/firecrawl",
+   "stars": 221069,
+   "lic": "AGPL-3.0",
+   "archived": "false",
+   "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to th"
+  },
+  {
+   "repo": "great-expectations/great_expectations",
+   "sha": "8af0e83b93a538f6a7e6438efdaa892ad2fb4f00",
+   "date": "2026-12-15T17:08:52Z",
+   "missing": true
+  },
+  {
+   "repo": "simonw/shot-scraper",
+   "sha": "f14311db6b2176f859205b4ff0adbf59f07bbc9f",
+   "date": "2026-12-07T21:52:14Z",
+   "name": "simonw/shot-scraper",
+   "stars": 2640,
+   "lic": "Apache-2.0",
+   "archived": "false",
+   "desc": "A CLI utility for taking screenshots of websites, recording video demos and scraping sites using Jav"
+  },
+  {
+   "repo": "jsvine/pdfplumber",
+   "sha": "af4c1b149d736e876197c345a6b0378d17b3d189",
+   "date": "2026-11-21T02:32:01Z",
+   "name": "jsvine/pdfplumber",
+   "stars": 10978,
+   "lic": "MIT",
+   "archived": "false",
+   "desc": "Plumb a PDF for detailed information about each char, rectangle, line, et cetera — and easily extrac"
+  },
+  {
+   "repo": "pandas-dev/pandas",
+   "sha": "e90795ff0e9a648ffd1eb23385cea9749b0ea19d",
+   "date": "2026-12-16T20:26:32Z",
+   "name": "pandas-dev/pandas",
+   "stars": 50797,
+   "lic": "BSD-3-Clause",
+   "archived": "false",
+   "desc": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data struct"
+  }
+ ]
+}

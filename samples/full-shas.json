@@ -1,0 +1,22 @@
+{
+ "simonw/datasette": "1b5acfa5a98d67649432aedd8207d874181484af",
+ "scrapy/scrapy": "585bfeca02fe6a089d431439958ff8b7c7ac610c",
+ "scrapy/protego": "637906185b2a54bb5cb2695d1cabf5188d83461e",
+ "rapidfuzz/RapidFuzz": "deac2513be77503d2af258c663986559d3d18675",
+ "dgtlmoon/changedetection.io": "6d7089fb6863820c010e8dda19864ab4e5086e80",
+ "simonw/git-history": "f6bf5e248c5fd56e37a0ab9c76bc8ce29a91e881",
+ "apify/crawlee": "0fc9ed90fd4d1c0cbd0d3b07dff8ab4d1802fe8d",
+ "unclecode/crawl4ai": "67b33bd827ca110c171d1e28100c26c03de0946f",
+ "SimplifyJobs/New-Grad-Positions": "b1248a6512c85012be684c2d610d0a10d82c8c7e",
+ "simonw/sqlite-utils": "ede1f8ff4d8b0c3de3559bebe92ee57c2d2bc564",
+ "frictionlessdata/frictionless-py": "a89290dd78145a6b30c41da03994c8d4a00d1370",
+ "firecrawl/firecrawl": "4bb573b81221403d6410f5d4b3c599dbaaf8d91a",
+ "huginn/huginn": "28536debb2bb93d62fadce667b6fa5c4000a47c0",
+ "speedyapply/JobSpy": "c1be997b61d6acefec8328f5f56c968ceef7e28a",
+ "simonw/shot-scraper": "f14311db6b2176f859205b4ff0adbf59f07bbc9f",
+ "dedupeio/dedupe": "3f61e79102910bd355e920a2df7e44c14c9cb247",
+ "remoteintech/remote-jobs": "bb6c0eef4b0126e65e793f8a3049e76637ca72b2",
+ "poteto/hiring-without-whiteboards": "f557f8d0481d18022a0451c4568c08a927268a1d",
+ "formulahendry/955.WLB": "eff96b0b20a5fc71d1d51cd9ff0c225eb5da140e",
+ "data-privacy-stack/presidio": "49e7011093502c7143942f73d26763386b90dbd3"
+}

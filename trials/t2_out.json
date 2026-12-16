@@ -1,0 +1,17 @@
+{
+ "scrapy": "2.20.0",
+ "fetched": {
+  "epicgames": {
+   "status": 200,
+   "jobs": 103
+  },
+  "motional": {
+   "status": 200,
+   "jobs": 64
+  }
+ },
+ "robots_forbidden": 1,
+ "robots_requests": 1,
+ "responses": 3,
+ "seconds": 3.47
+}
