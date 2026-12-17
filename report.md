@@ -172,18 +172,11 @@
 | 19 | poteto/hiring-without-whiteboards | f557f8d | 2026-11-30 | 54307 | MIT | 18/14/8/10 | 50 | 源码或文档可见 |
 | 20 | formulahendry/955.WLB | eff96b0 | 2025-02-03 | 36460 | 无 LICENSE 文件 | 20/12/6/4 | 42 | 源码或文档可见 |
 
-### Top 3 试跑
-- Datasette：38 条入库，分面 44 ms，状态 {'有效': 24, '新': 18, '待复核': 4}，pii_hits=0
-- Scrapy 2.20.0：{'epicgames': {'status': 200, 'jobs': 103}, 'motional': {'status': 200, 'jobs': 64}}，robots 拦截 1 次，3.47 s
-- Protego 0.7.0：https://boards-api.greenhouse.io/v1/boards/riotgames/jobs → 允许；https://boards-api.greenhouse.io/embed/job_board?for=riotgames → 禁止；https://api.lever.co/v0/postings/spotify?mode=json → 允许；https://app.mokahr.com/social-recruitment/shopee/74378 → 禁止；https://app.mokahr.com/social-recruitment/example/1 → 允许；https://careers.tencent.com/tencentcareer/api/post/Query → robots.txt 返回网页而不是规则：不视为许可，按站点条款人工确认；https://hr.163.com/job-list.html → robots.txt 返回网页而不是规则：不视为许可，按站点条款人工确认
-- RapidFuzz（加测）：38 条 → 32 组，1.1 ms
-
 #### #01 simonw/datasette
 - 核心机制：把 SQLite 发布成可浏览、可筛选、带 JSON API 的网站：分面（facet）、列筛选、视图、CSV 导出
 - 可借用：岗位表的「后台」：每天的快照进 SQLite，分面直接回答「今天有几个 HMI 岗、几个资深岗」，CSV 一键导出
 - 位置与调度：客户端：浏览器、JSON API / 推理：无（SQL） / 交接：视图 jobs_status 计算新、有效、待复核、下架 / 存储：jobs.db
 - 证据：trials/t1：datasette 0.65.7。38 条真实岗位入库，分面查询 44 ms；按「游戏交互/UI」筛出 13 条；状态视图：新 18、有效 24、待复核 4；入库字段扫描联系方式 0 处
-- 图：diagrams/repo-01.svg
 - 试跑：`cd trials && python3 -m venv venv && ./venv/bin/pip install datasette sqlite-utils && ./venv/bin/python t1_datasette.py  # 通过条件：facet 有结果且 pii_hits=0`
 
 #### #02 scrapy/scrapy
@@ -191,7 +184,6 @@
 - 可借用：抓取层默认合规：robots 不允许的地址直接不发请求，并计入统计；每个来源 1 秒间隔、单并发
 - 位置与调度：客户端：Python 进程 / 推理：无 / 交接：robots 中间件拦截 / 存储：JSON 快照
 - 证据：trials/t2：Scrapy 2.20.0，ROBOTSTXT_OBEY=True。抓取 2 个官方招聘板（103 + 64 条），对 robots 禁止的 /embed/ 地址拦截 1 次，用时 3.5 s。发现：2.20 里旧写法 start_requests() 不再被调用，需改成 async def start()
-- 图：diagrams/repo-02.svg
 - 试跑：`cd trials && ./venv/bin/pip install scrapy && ./venv/bin/python t2_scrapy_robots.py  # 通过条件：robots_forbidden=1 且两个看板 status=200`
 
 #### #03 scrapy/protego
@@ -199,7 +191,6 @@
 - 可借用：每个新来源上线前先过 robots 审计：允许 / 禁止 / 「robots 返回网页」三种结论，后者转人工看条款
 - 位置与调度：客户端：审计脚本 / 推理：无 / 交接：来源清单里的合规结论 / 存储：t3_out.json
 - 证据：trials/t3：Protego 0.7.0 审计 7 个地址。Greenhouse 看板允许、/embed/ 禁止；Lever 允许且 Crawl-delay=1；Moka 指定页面禁止；腾讯招聘、网易招聘的 robots.txt 返回的是网页，按「不视为许可、人工核对条款」处理
-- 图：diagrams/repo-03.svg
 - 试跑：`cd trials && ./venv/bin/pip install protego && ./venv/bin/python t3_protego_audit.py  # 通过条件：embed 与 Moka 指定页为禁止，HTML robots 被标记`
 
 #### #04 dgtlmoon/changedetection.io
@@ -207,7 +198,6 @@
 - 可借用：国内车企招聘页多为单页应用，可用它盯「岗位列表区域」的变化，只在变化时提醒人工核对
 - 位置与调度：客户端：自托管 Web / 推理：无 / 交接：变化通知 / 存储：历史快照
 - 证据：README 写明 CSS 选择器过滤、Playwright 渲染与多种通知方式
-- 图：diagrams/repo-04.svg
 - 试跑：`docker compose up -d  # 本机无 Docker，未执行`
 
 #### #05 rapidfuzz/RapidFuzz
@@ -215,7 +205,6 @@
 - 可借用：去重：同公司、同用工类型、核心职位名相似度 ≥90 视为同一岗位，多地发布合并成一条
 - 位置与调度：客户端：Python 脚本 / 推理：无 / 交接：group 字段写回岗位表 / 存储：jobs.json
 - 证据：trials/t4：RapidFuzz 3.14.7。38 条真实岗位合并为 32 组，1.1 ms；例：Scopely「Principal UX Designer」5 条多地发布合并为 1 组。第一版不区分合同工，会把合同岗和正式岗并在一起（31 组），已修正
-- 图：diagrams/repo-05.svg
 - 试跑：`cd trials && ./venv/bin/pip install rapidfuzz && ./venv/bin/python t4_rapidfuzz_dedup.py  # 通过条件：fuzzy_groups < rows`
 
 #### #06 simonw/git-history
@@ -223,7 +212,6 @@
 - 可借用：过期下架的依据：岗位从官方板上消失的那一天，就是表里标「已下线」的那一天
 - 位置与调度：客户端：CLI / 推理：无 / 交接：item 版本表 / 存储：SQLite
 - 证据：README 写明 --id 指定主键、按提交生成版本表；最近提交 2025-12
-- 图：diagrams/repo-06.svg
 - 试跑：`pip install git-history && git-history file history.db jobs.json --id id  # 需要已有 git 快照历史，未执行`
 
 #### #07 apify/crawlee
@@ -231,7 +219,6 @@
 - 可借用：单页应用的招聘页需要浏览器渲染时的备选；队列和重试设计可借鉴
 - 位置与调度：客户端：Node 进程 / 推理：无 / 交接：请求队列 / 存储：dataset
 - 证据：文档写明 respectRobotsTxtFile 选项与 Playwright 爬虫
-- 图：diagrams/repo-07.svg
 - 试跑：`npx crawlee create my-crawler  # 未执行`
 
 #### #08 unclecode/crawl4ai
@@ -239,7 +226,6 @@
 - 可借用：把官方岗位详情页转成干净文本，再让模型只抽「城市、经验、截止时间」三个字段
 - 位置与调度：客户端：Python / 推理：可接模型抽取 / 交接：结构化 JSON / 存储：本地
 - 证据：README 写明 check_robots_txt 与 LLM 抽取策略
-- 图：diagrams/repo-08.svg
 - 试跑：`pip install crawl4ai && crawl4ai-setup  # 需下载浏览器，未执行`
 
 #### #09 data-privacy-stack/presidio
@@ -247,7 +233,6 @@
 - 可借用：内推人姓名、手机号、微信号在入库前统一打码；中文需要自己加手机号、微信号识别规则
 - 位置与调度：客户端：Python / 推理：NLP 模型 + 规则 / 交接：脱敏后文本 / 存储：不落原文
 - 证据：原 microsoft/presidio 已迁到 data-privacy-stack 组织；README 写明自定义 recognizer
-- 图：diagrams/repo-09.svg
 - 试跑：`pip install presidio-analyzer presidio-anonymizer  # 需下载语言模型，未执行；本站用正则扫描代替（t1 pii_hits=0）`
 
 #### #10 SimplifyJobs/New-Grad-Positions
@@ -255,7 +240,6 @@
 - 可借用：「关闭标记」和「每天自动提交」正是日更信息库的核心机制；内容无许可证，只学机制、不搬内容
 - 位置与调度：客户端：GitHub README / 推理：无 / 交接：社区 PR / 存储：仓库 JSON
 - 证据：README 中有「🔒 Job application is closed」标记；仓库未提供 LICENSE 文件
-- 图：diagrams/repo-10.svg
 - 试跑：`git clone --depth 1 https://github.com/SimplifyJobs/New-Grad-Positions  # 只读参考`
 
 #### #11 simonw/sqlite-utils
@@ -263,7 +247,6 @@
 - 可借用：每天的 JSON 快照一行代码入库，表结构随字段自动扩展
 - 位置与调度：客户端：Python / 推理：无 / 交接：jobs.db / 存储：SQLite
 - 证据：t1 中用 sqlite-utils 4.4 建表 jobs、建索引和视图 jobs_status，全部成功
-- 图：diagrams/repo-11.svg
 - 试跑：`./venv/bin/pip install sqlite-utils  # 已在 t1 中使用`
 
 #### #12 frictionlessdata/frictionless-py
@@ -271,7 +254,6 @@
 - 可借用：把「来源链接、抓取时间、最后核验时间」设为必填，缺一条就不发布当天的表
 - 位置与调度：客户端：Python / 推理：无 / 交接：校验报告 / 存储：schema.json
 - 证据：方向 06 已实测 frictionless 校验；本方向只借用规则
-- 图：diagrams/repo-12.svg
 - 试跑：`pip install frictionless && frictionless validate jobs.csv --schema schema.json  # 本方向未执行`
 
 #### #13 firecrawl/firecrawl
@@ -279,7 +261,6 @@
 - 可借用：能力强但偏重；AGPL 自托管改动需开源，托管版有费用，不作为主方案
 - 位置与调度：客户端：API / 推理：可接模型 / 交接：JSON / 存储：服务端
 - 证据：LICENSE 为 AGPL-3.0
-- 图：diagrams/repo-13.svg
 - 试跑：`docker compose up  # 本机无 Docker，未执行`
 
 #### #14 huginn/huginn
@@ -287,7 +268,6 @@
 - 可借用：每日简报的另一种实现：抓取代理 → 过滤代理 → 摘要代理
 - 位置与调度：客户端：自托管 Rails / 推理：无 / 交接：事件链 / 存储：数据库
 - 证据：README 写明 WebsiteAgent、DigestAgent
-- 图：diagrams/repo-14.svg
 - 试跑：`docker run -it -p 3000:3000 ghcr.io/huginn/huginn  # 本机无 Docker，未执行`
 
 #### #15 dedupeio/dedupe
@@ -295,7 +275,6 @@
 - 可借用：岗位量变大、标题写法很乱时的升级方案；当前规模用 RapidFuzz 足够
 - 位置与调度：客户端：Python / 推理：主动学习模型 / 交接：聚类结果 / 存储：训练文件
 - 证据：最近提交 2025-07，更新放缓
-- 图：diagrams/repo-15.svg
 - 试跑：`pip install dedupe  # 未执行`
 
 #### #16 simonw/shot-scraper
@@ -303,7 +282,6 @@
 - 可借用：给每个岗位来源页留一张核验截图，信息有误时可以回查当天的页面
 - 位置与调度：客户端：CLI / 推理：无 / 交接：截图 / 存储：本地
 - 证据：README 写明 --selector 局部截图
-- 图：diagrams/repo-16.svg
 - 试跑：`pip install shot-scraper && shot-scraper install  # 未执行`
 
 #### #17 remoteintech/remote-jobs
@@ -311,7 +289,6 @@
 - 可借用：「一家公司一个文件 + PR 审核」的维护方式，适合公司来源清单
 - 位置与调度：客户端：静态站 / 推理：无 / 交接：PR 审核 / 存储：Markdown 文件
 - 证据：LICENSE 原文：ISC，另含 MIT 与 SIL 组件
-- 图：diagrams/repo-17.svg
 - 试跑：`git clone --depth 1 https://github.com/remoteintech/remote-jobs  # 只读参考`
 
 #### #18 speedyapply/JobSpy
@@ -319,7 +296,6 @@
 - 可借用：反面参照：聚合站条款普遍禁止自动抓取，本方向不用；只用企业官方公开来源
 - 位置与调度：客户端：Python / 推理：无 / 交接：DataFrame / 存储：CSV
 - 证据：README 列出支持的站点；这些站点的用户条款限制自动化抓取，合规风险高
-- 图：diagrams/repo-18.svg
 - 试跑：`pip install python-jobspy  # 合规原因不执行`
 
 #### #19 poteto/hiring-without-whiteboards
@@ -327,7 +303,6 @@
 - 可借用：说明「垂直维度」能撑起一个长期被引用的列表；HMI 版可按「是否接受转行」标注
 - 位置与调度：客户端：GitHub README / 推理：无 / 交接：PR / 存储：Markdown
 - 证据：README 为单表结构，社区持续更新
-- 图：diagrams/repo-19.svg
 - 试跑：`git clone --depth 1 https://github.com/poteto/hiring-without-whiteboards  # 只读参考`
 
 #### #20 formulahendry/955.WLB
@@ -335,10 +310,7 @@
 - 可借用：国内垂直名单能获得关注的例子；最近提交 2025-02，说明社区名单容易停更
 - 位置与调度：客户端：GitHub README / 推理：无 / 交接：PR / 存储：Markdown
 - 证据：仓库未提供 LICENSE 文件；最近提交 2025-02-03
-- 图：diagrams/repo-20.svg
 - 试跑：`git clone --depth 1 https://github.com/formulahendry/955.WLB  # 只读参考`
-
-最值得移植：Scrapy ROBOTSTXT_OBEY + Protego 审计，加上每条记录的来源链接、抓取时间、最后核验时间。三分支总图：diagrams/branch-flows.svg。
 
 ## 04 第一性原理 7 问
 问题：岗位信息本来就是公开的，别人为什么要为一张汇总表付钱？
@@ -361,7 +333,7 @@
 
 
 ## 05 网站与筛选器
-岗位信息表筛选器：38 条真实岗位（6 家官方招聘板，抓取于 2026-12-17 04:53 上海时间）+ 8 条示例数据。可按方向、地区、资深度、更新时间、来源可信度、关键词筛选；显示最后核验时间和状态（新 / 有效 / 待复核 / 下架）；同岗多地合并；导出 CSV 和每日简报草稿。视觉：报纸分类广告版（灰白新闻纸 + 黑色衬线标题 + 印刷青色 + 栏线）。部署：gh-pages 分支，无自定义 Actions。
+岗位信息表筛选器：38 条真实岗位（6 家官方招聘板，抓取于 2026-12-17 04:53 上海时间）+ 8 条示例数据。可按方向、地区、资深度、更新时间、来源可信度、关键词筛选；显示最后核验时间和状态；同岗多地合并；导出 CSV 和每日简报草稿。视觉：Apple keynote / bento slides 风格（深色沉浸 + 浅色数据区 + 系统字体 + 克制动效）。
 
 ## 06 100 倍能力提升分析（未改代码）
 对象：从「各公司官网」到「一张可信的日更表」的链路。目标能力：每天能核对的岗位数，同时错误率不上升。
